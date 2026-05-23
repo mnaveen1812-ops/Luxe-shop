@@ -25,7 +25,7 @@ app.use(cors({
   },
 }));
 
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PORT || 5005;
 const JWT_SECRET = process.env.JWT_SECRET;
 const stripeKey = process.env.STRIPE_SECRET_KEY;
 const stripePublishableKey = process.env.STRIPE_PUBLISHABLE_KEY;
@@ -37,7 +37,6 @@ const SMTP_HOST = process.env.SMTP_HOST || 'smtp.gmail.com';
 const SMTP_PORT = process.env.SMTP_PORT ? Number(process.env.SMTP_PORT) : 587;
 const SMTP_USER = process.env.SMTP_USER || 'mnaveenn850@gmail.com';
 const SMTP_PASS = process.env.SMTP_PASS;
-
 let mailTransport = null;
 if (SMTP_HOST) {
   mailTransport = nodemailer.createTransport({
